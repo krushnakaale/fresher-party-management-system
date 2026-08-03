@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Fresher's Party Management System
 
 A full-stack MVP for running a college fresher's party end-to-end: student
@@ -148,3 +149,7 @@ hardening → Testing → Deployment.
 - Create Volunteer accounts only through the trusted `POST
   /api/admin/volunteers` endpoint (Super Admin only) — don't expose open
   admin signup anywhere
+=======
+# fresher-party-management-system
+Full-stack event management system for college fresher's parties — student registration, Razorpay payments, secure QR entry passes, and an admin dashboard with live QR scanning. Built with React, Node.js, Express, and MongoDB.
+>>>>>>> f1808d4828b564db946c42309a8fbc3ac022f7d8
