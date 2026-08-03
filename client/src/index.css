@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-midnight text-ink font-body bg-grid-glow bg-fixed;
+}
+
+::selection {
+  background: #ff2e9a;
+  color: #0f0a1f;
+}
+
+/* Ticket-stub shape: perforated edge signature element used across the app */
+.ticket-stub {
+  position: relative;
+}
+.ticket-stub::before,
+.ticket-stub::after {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  background: #0f0a1f;
+  border-radius: 999px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.ticket-stub::before {
+  left: -12px;
+}
+.ticket-stub::after {
+  right: -12px;
+}
+
+.perforated {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 6px,
+    rgba(182, 172, 209, 0.4) 6px,
+    rgba(182, 172, 209, 0.4) 12px
+  );
+  width: 1px;
+}
+
+/* visible keyboard focus for accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #31e6e0;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
